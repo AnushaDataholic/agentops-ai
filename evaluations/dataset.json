@@ -1,0 +1,17 @@
+[
+  {
+    "service": "order-service",
+    "description": "Order API returns HTTP 500 with database timeouts.",
+    "expected_action": "reset_connection_pool"
+  },
+  {
+    "service": "cart-service",
+    "description": "Cart API returns HTTP 503 and memory usage is high.",
+    "expected_action": "restart_service"
+  },
+  {
+    "service": "payment-service",
+    "description": "Payment API failures started after a new deployment.",
+    "expected_action": "rollback_deployment"
+  }
+]

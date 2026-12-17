@@ -3,7 +3,9 @@ from uuid import uuid4
 
 from langgraph.types import Command
 from dotenv import load_dotenv
+from observability.logging import configure_logging
 
+configure_logging()
 load_dotenv()
 
 from workflows.checkpoint import create_workflow
