@@ -1,0 +1,61 @@
+{
+  "order-service": {
+    "logs": [
+      "ERROR HikariPool - Connection is not available",
+      "ERROR SQLTransientConnectionException: Connection timeout",
+      "WARN Database connection pool exhausted",
+      "ERROR POST /orders returned HTTP 500"
+    ],
+    "metrics": {
+      "cpu_usage": 42,
+      "memory_usage": 65,
+      "active_db_connections": 100,
+      "max_db_connections": 100,
+      "error_rate": 35,
+      "response_time_ms": 8500
+    },
+    "deployment": {
+      "current_version": "2.1.0",
+      "previous_version": "2.0.0",
+      "recent_deployment": false
+    }
+  },
+  "cart-service": {
+    "logs": [
+      "ERROR Java heap space",
+      "WARN Garbage collection overhead limit exceeded",
+      "ERROR Cart service process terminated",
+      "ERROR GET /cart returned HTTP 503"
+    ],
+    "metrics": {
+      "cpu_usage": 91,
+      "memory_usage": 99,
+      "error_rate": 48,
+      "response_time_ms": 6200
+    },
+    "deployment": {
+      "current_version": "1.4.0",
+      "previous_version": "1.3.0",
+      "recent_deployment": false
+    }
+  },
+  "payment-service": {
+    "logs": [
+      "INFO Deployment version 3.2.0 completed",
+      "ERROR Payment configuration validation failed",
+      "ERROR Payment gateway initialization failed",
+      "ERROR POST /payments returned HTTP 500"
+    ],
+    "metrics": {
+      "cpu_usage": 38,
+      "memory_usage": 52,
+      "error_rate": 72,
+      "response_time_ms": 3100
+    },
+    "deployment": {
+      "current_version": "3.2.0",
+      "previous_version": "3.1.0",
+      "recent_deployment": true
+    }
+  }
+}

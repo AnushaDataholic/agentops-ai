@@ -1,0 +1,17 @@
+[
+  {
+    "id": "RB-001",
+    "title": "Database Connection Pool Exhaustion",
+    "content": "Symptoms include HikariPool connection timeouts, HTTP 500 errors and active connections reaching the configured maximum. Investigate connection leaks and long-running transactions. A temporary sandbox remediation is reset_connection_pool. Permanent resolution requires fixing connection management."
+  },
+  {
+    "id": "RB-002",
+    "title": "Java Heap Memory Exhaustion",
+    "content": "Symptoms include Java heap space errors, excessive garbage collection, high memory utilization and HTTP 503 responses. A temporary sandbox remediation is restart_service. Investigate heap dumps, memory leaks and JVM memory configuration."
+  },
+  {
+    "id": "RB-003",
+    "title": "Deployment Configuration Failure",
+    "content": "A recent deployment followed by configuration validation errors and increased HTTP 500 responses may indicate a deployment regression. A sandbox remediation is rollback_deployment. Validate the previous stable configuration before redeployment."
+  }
+]
